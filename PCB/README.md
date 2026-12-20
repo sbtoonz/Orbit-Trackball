@@ -1,0 +1,8 @@
+# Optional passive switch boards
+
+The two KiCad 10 projects use the same five upper mounting axes and six switch centers as the printed rails. They are alternatives to the printed carriers. Both are required for a full PCB set. The XIAO, power selection, encoder, pull-ups and optical module are separate. This is a hand-wired hybrid. No PCBA service is included.
+
+- Pair is 30.00 × 11.90 mm and Quad is 30.00 × 34.33 mm at the maximum extents. Use two layers of 1.6 mm FR-4 with 1 oz copper and plated switch holes. Each separate Gerber ZIP contains both copper layers, masks, outline, silkscreen and separate PTH and NPTH drills. Confirm the outline, both drills and correct board count in the fab viewer. No panelization is assumed.
+- Use one Pair and one Quad. Order bare boards only after validating the switch, housing and cable envelope. Install all switches flush from the top and solder underneath. The position tables are for manual placement. Their origin is the lower left of each local board envelope, Y pointing up. Rotation is zero against the included custom footprints. COM end disambiguates each orientation. J1 uses direct wires. There are no SMT parts and no machine placement file is needed.
+- Reading J1 from square pad to the right, Pair goes K1, GND, K2. Quad goes K3, K5, GND, K6, K4. Verify with a meter and use the direct map in Docs/Integration.md. For the printed variant route the same inputs to NO. No diodes or matrix scanning are involved.
+- Both boards passed KiCad schematic ERC and PCB DRC with schematic parity. Checks/Pad_check.txt also compares coordinates, terminal nets and drill sizes to the mechanical layout. Physical tolerances, assembly and electrical behavior still need testing.

@@ -1,0 +1,11 @@
+* -text
+*.step binary
+*.stl binary
+*.FCStd binary
+*.zip binary
+*.pdf binary
+assets/model.js binary
+assets/three.min.js binary
+downloads/*.html binary
+archive/*.html binary
+Orbit_F_Viewer.html binary

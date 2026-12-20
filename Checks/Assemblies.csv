@@ -1,0 +1,9 @@
+Assembly,Named components,Solid count,Bad solids,Matching names
+Button_switches.step,30,30,0,True
+Encoder_drive.step,7,10,0,True
+Orbit_F_PCB_Battery.step,137,166,0,True
+Orbit_F_PCB_USB.step,134,153,0,True
+Orbit_F_Printed_Battery.step,137,166,0,True
+Orbit_F_Printed_USB.step,134,153,0,True
+PMW3610_module.step,14,30,0,True
+XIAO_ESP32S3.step,37,37,0,True

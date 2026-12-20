@@ -1,0 +1,3 @@
+Designator,Part,Center X mm,Center Y mm,Rotation deg,Side,COM end,Method
+SW1,D2FC-F-7N(20M),8.275,6.1578,0,Top,left,Manual through-hole
+SW2,D2FC-F-7N(20M),21.725,6.1578,0,Top,right,Manual through-hole

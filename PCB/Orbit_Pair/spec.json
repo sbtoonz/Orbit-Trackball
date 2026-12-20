@@ -1,0 +1,81 @@
+{
+  "root": "c527c0d9-0edc-4629-a8ab-206600a7046f",
+  "components": [
+    {
+      "ref": "SW1",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCR",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K1"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "5d77b405-bb52-4f73-80ed-844693a04165"
+    },
+    {
+      "ref": "SW2",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCL",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K2"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "29ec38cb-0878-439d-8cc6-8b023af03164"
+    },
+    {
+      "ref": "J1",
+      "value": "SOLDER",
+      "footprint": "Wire3",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "K1",
+          "K1"
+        ],
+        [
+          "2",
+          "GND",
+          "GND"
+        ],
+        [
+          "3",
+          "K2",
+          "K2"
+        ]
+      ],
+      "id": "18378029-3866-48e1-bcc1-ec7ed5b2d93f"
+    }
+  ],
+  "failed": [],
+  "pinmap": [
+    "Direct active low"
+  ]
+}

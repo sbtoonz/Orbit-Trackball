@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Orbit F · Trackball configurator</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/controls.css"><link rel="stylesheet" href="assets/site.css"></head><body><div class="sitebar"><div class="barin"><a href="index.html" class="wordmark"><img alt="" src="assets/mark.svg" width="34" height="34">ORBIT <span>REV F</span></a><div class="quick"><a href="index.html" class="selected">Configure</a><a href="files.html" class="">Files</a><a href="guide.html" class="">Build guide</a><a href="#cost" class="">BOM</a></div></div></div><main><header><div><b class=tag>ORBIT &nbsp; / &nbsp; REV F &nbsp; · &nbsp; FIT PROTOTYPE</b><h1>Trackball configurator</h1><small>ESP32-S3 &nbsp; · &nbsp; PMW3610 &nbsp; · &nbsp; USB-C + BLE</small></div><div class="sum n"><b id=total></b><small id=diff></small></div></header>
+<div class=config>
+<label>Controller<select id=board><option value=xiao>XIAO ESP32-S3</option><option value=mini>SuperMini HW-747 · trial</option></select></label>
+<label>Switch mounts<select id=mount><option value=Printed>Printed carriers</option><option value=PCB>Custom PCBs</option></select></label>
+<label>Power<select id=power><option value=usb>USB power</option><option value=cell>Battery option</option></select></label>
+<label>Stabilizers<select id=bars><option value=cherry>Cherry 2U · trial</option><option value=finished>Finished bars · quote</option><option value=stock>DIY · trial wire</option><option value=own>Matching set on hand</option></select></label>
+</div>
+<p id=buildnote class=note></p>
+<div class="actions"><a href="Assemblies/Orbit_F_Printed_USB.step" class="primary" id="downloadCad" download>Selected assembly · STEP</a><a href="downloads/Orbit_F_Print_Set.zip" id="carrierPack" download>Print set · STL</a><a href="downloads/Orbit_F_Fit_Test.zip" download>Fit test</a><a href="files.html">All files ↗</a></div>
+<noscript>Enable JavaScript to use the viewer and calculate costs. <a href="files.html">Download the files directly.</a></noscript>
+<p id="modelError" hidden>3D preview unavailable. You can still price the parts or open the STEP assembly.</p><div id=model><nav><button data-v="5">Encoder</button><button data-v="0">Closed</button><button data-v="1" class=active>Open</button><button data-v="2">Electronics</button><button data-v="3">Exploded</button><button data-v="4">Underside</button></nav>
+<section><div id=stage><div id="loading" class="loading">Loading 3D preview…</div><div id=picked>Drag to orbit · Tap a part to identify it</div><div id=warn></div></div><aside><div class=row><b id=variant></b><div><label>Zoom <input id=zoom type=range min=60 max=260 value=100></label> <button id=reset>Reset</button></div></div><p id=caption class=note></p></aside></section>
+</div><div class="barcard">
+<div><div class=tag>BUTTON HARDWARE &nbsp; / &nbsp; LINK 8–15</div>
+<h2>8 stabilizer bars · original CAD</h2>
+<p>Two per long paddle. The drawing and STEP are the target shape, not a measurement of the Cherry wire. All eight STEP parts use the same shape. Check one bar in the printed gauge and test both ends of one key before committing to a batch.</p>
+<div class=links><button id=stepfile>Save one bar · STEP</button> <a href="https://www.quickspring.com/wire-forms" target="_blank" rel="noopener">Custom wire inquiry</a> <a href="https://divinikey.com/products/cherry-8u-stabilizer-wire" target="_blank" rel="noopener">Cherry wire · select 2U</a></div>
+</div>
+<div>
+<svg viewBox="0 0 308 136" role="img" aria-label="Stabilizer geometry in millimeters, enlarged. Overall 21.8 by 6.8. 16 between tips." style="width:100%;display:block">
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#136d6a"/></marker></defs>
+<path d="M48 99H28A5 5 0 0 1 23 94V44A5 5 0 0 1 28 39H228A5 5 0 0 1 233 44V94A5 5 0 0 1 228 99H208" stroke="#163c4a" stroke-width="8" fill="none"/>
+<g fill="none" stroke="#136d6a" stroke-width="1.1" marker-start="url(#arr)" marker-end="url(#arr)"><path d="M19 22H237"/><path d="M48 117H208"/><path d="M252 35V103"/></g>
+<g stroke="#82a7a4"><path d="M19 18V36M237 18V36M48 104V121M208 104V121M236 35H258M236 103H258"/></g>
+<g font-size="13" fill="#114940" font-weight="600" text-anchor="middle"><text x="128" y="15">21.80 mm</text><text x="128" y="133">16.00 mm</text><text x="279" y="73">6.80</text><text x="128" y="73">Ø 0.80 mm</text></g>
+</svg>
+<p class=note>Enlarged view · 21 × 6 mm centers · 2 mm straight tips · 0.10 mm inside bend radius · 37.14 mm nominal wire path per bar. Confirm material, temper and bend feasibility with the fabricator.</p>
+</div></div>
+<details id=cost open><summary>Bill of materials</summary>
+<div class=row><p id=current></p><button id=export>Export selected BOM · CSV</button></div>
+<p class=note>Enter your entire purchase cost per row in USD, including pack minimums. Blank prices stay open. Enter 0 for items you own. Prices stay in this tab while you switch configurations.</p>
+<div id=rows></div>
+<div class="row last"><b id=again></b><span id=remaining></span></div>
+<p class=note>Estimates include a $4 reserve. Verify lens inclusion, shipping, taxes, battery compatibility and actual checkout prices. Search links are leads only. This prototype still needs physical fit testing.</p>
+</details>
+<footer class=note>Use STEP for measurements. The Cherry option changes pricing only. Inspect the original geometry before ordering. Flexible leads and glue fillets are omitted. Antenna, optics, encoder and cell shapes are fit references. The smaller side cap is a blank. The geared ring, case walls and switch travel still require prototype tests.</footer></main>
+
+<script src="assets/bom.js"></script>
+<script defer src="assets/three.min.js"></script>
+<script defer src="assets/model.js"></script>
+</body></html>

@@ -1,0 +1,22 @@
+Description,USD allowance,Applies to,Notes,Amazon search (not a quote),Supplier
+XIAO ESP32-S3,7.49,all,"1 × 113991114, no headers, include antenna. Group with Omrons.",https://www.amazon.com/s?k=Seeed+Studio+113991114+XIAO+ESP32S3+unsoldered,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991114/19285530
+PMW3610 board,22.50,all,1 × assembled. Match Sidera 2.1 mounting and J1 before buying.,https://www.amazon.com/s?k=PMW3610+Sidera+sensor+board+LM18+LSI,https://skree.us/products/pmw3610-sensor-board
+LM18-LSI lens,0.00,all,"1 × confirm included, otherwise add cost.",https://www.amazon.com/s?k=PMW3610+LM18-LSI+lens,
+Six Omron switches,3.30,all,6 × D2FC-F-7N(20M) at $0.55 planning price. Compare complete packs.,https://www.amazon.com/s?k=Omron+D2FC-F-7N+20M+6+switches,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2FC-F-7N-20M/20484121
+Kailh encoder,2.80,all,"1 × 9 mm, verify CEN989012R10 footprint and hex. Target.",https://www.amazon.com/s?k=Kailh+mouse+encoder+9mm,https://shop.facfox.com/product/scroll-wheel-encoder-for-gaming-mouse-ttc-kailh-alps/
+Tracking ball,11.99,all,"1 × 25.00 mm, patterned optical surface. Target, not confirmed stock.",https://www.amazon.com/s?k=25mm+replacement+trackball+Keychron+Nape+Pro,
+Bearing pack,3.00,all,3 × polished 2 mm spheres. Target.,https://www.amazon.com/s?k=2mm+silicon+nitride+ceramic+bearing+balls,
+Custom keyboard stabilizer wires,3.99,all,"8 × 0.80 mm wire, 21 × 6 mm centers, inward tips. K&S 5501 is trial stock only. Forming costs extra.",https://www.amazon.com/s?k=K%26S+5501+music+wire+.032,https://ksmetals.com/products/mw-032
+Drive hardware and finishing,4.50,all,"Pinion fit, axle adaptation, guides and finishing allowance. No extra roller in this CAD.",,
+Fasteners and insulation,3.50,all,Includes 2 × 1.5 × 4 mm low-head thread-forming screws and 0.15 mm insulating film for the keeper. Assumes existing stock.,https://www.amazon.com/s?k=M1.5x4+self+tapping+small+screws+plastic,
+Wire and passives,1.50,all,"Top-up only. 6 × 2.7k, 1 × 10k, encoder pull-ups, 100 nF if required.",https://www.amazon.com/s?k=flexible+insulated+34+AWG+hookup+wire,
+"Cable, feet, epoxy, filament",0.00,all,Already owned including a USB data cable. Enter full pack cost if needed.,,
+Switch carrier material,0.15,Printed,One pair of printed mounts.,,
+PCB orders,4.00,PCB,Two different bare boards. Placeholder for both order minimums together. Hand solder.,,https://cart.jlcpcb.com/quote
+Extra PCB freight,9.00,PCB,Unquoted allowance on top of supplier shipping.,,
+Protected 1S LiPo,9.00,cell,Placeholder only. Max 10 × 20 × 4.5 mm including protection. No pack qualified.,,
+Slide switch and pad,1.00,cell,MSK12C02 plus insulating tape allowance. Check current and contact ratings.,https://www.amazon.com/s?k=MSK12C02+SPDT+slide+switch,https://www.lcsc.com/product-detail/Slide-Switches_SHOU-HAN-MSK12C02_C431540.html
+Extra battery shipping,0.00,cell,Assumes no separate fee. Replace with actual service charge.,,
+Combined parts shipping,10.00,all,"Optimistic. Two $5 parcels, all remaining orders free. Earlier allowance was $17.",,
+"Taxes, tariffs and fees",6.00,all,Placeholder across all orders. Use actual total.,,
+Spare fit allowance,4.00,all,Cash reserved for a failed fit or reprint.,,

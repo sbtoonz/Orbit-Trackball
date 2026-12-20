@@ -1,0 +1,2720 @@
+{
+  "Printed_USB": [
+    {
+      "name": "Upper",
+      "path": "Parts/01_Shell/Upper.step",
+      "color": "#E6E8E0"
+    },
+    {
+      "name": "Lower",
+      "path": "Parts/01_Shell/Lower.step",
+      "color": "#3B5263"
+    },
+    {
+      "name": "Foot17",
+      "path": "Parts/01_Shell/Foot17.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Foot18",
+      "path": "Parts/01_Shell/Foot18.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Cap6",
+      "path": "Parts/02_Buttons/Cap6.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap5",
+      "path": "Parts/02_Buttons/Cap5.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap4",
+      "path": "Parts/02_Buttons/Cap4.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap3",
+      "path": "Parts/02_Buttons/Cap3.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap107",
+      "path": "Parts/02_Buttons/Cap107.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Link8",
+      "path": "Parts/02_Buttons/Link8.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link9",
+      "path": "Parts/02_Buttons/Link9.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link10",
+      "path": "Parts/02_Buttons/Link10.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link11",
+      "path": "Parts/02_Buttons/Link11.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link12",
+      "path": "Parts/02_Buttons/Link12.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link13",
+      "path": "Parts/02_Buttons/Link13.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link14",
+      "path": "Parts/02_Buttons/Link14.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link15",
+      "path": "Parts/02_Buttons/Link15.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Slider",
+      "path": "Parts/01_Shell/Slider.step",
+      "color": "#EF683A"
+    },
+    {
+      "name": "Aux_blank",
+      "path": "Parts/01_Shell/Aux_blank.step",
+      "color": "#304A5D"
+    },
+    {
+      "name": "Light_pipe",
+      "path": "Parts/01_Shell/Light_pipe.step",
+      "color": "#89BDC7"
+    },
+    {
+      "name": "Bearing28",
+      "path": "Parts/03_Trackball/Bearing28.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing29",
+      "path": "Parts/03_Trackball/Bearing29.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing30",
+      "path": "Parts/03_Trackball/Bearing30.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Cup",
+      "path": "Parts/03_Trackball/Cup.step",
+      "color": "#4B6880"
+    },
+    {
+      "name": "Ball",
+      "path": "Parts/03_Trackball/Ball.step",
+      "color": "#3076A6"
+    },
+    {
+      "name": "Collar",
+      "path": "Parts/03_Trackball/Collar.step",
+      "color": "#304B5A"
+    },
+    {
+      "name": "Ring",
+      "path": "Parts/03_Trackball/Ring.step",
+      "color": "#DB8437"
+    },
+    {
+      "name": "Pinion",
+      "path": "Parts/04_Encoder/Pinion.step",
+      "color": "#F4BF53"
+    },
+    {
+      "name": "Encoder",
+      "path": "Parts/04_Encoder/Encoder.step",
+      "color": "#824442"
+    },
+    {
+      "name": "Cup_screw59",
+      "path": "Parts/03_Trackball/Cup_screw59.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw60",
+      "path": "Parts/03_Trackball/Cup_screw60.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw62",
+      "path": "Parts/03_Trackball/Cup_screw62.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Sensor_fixing1",
+      "path": "Parts/05_Optics/Sensor_fixing1.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sensor_fixing4",
+      "path": "Parts/05_Optics/Sensor_fixing4.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sidera_2p1",
+      "path": "Parts/05_Optics/Sidera_2p1.step",
+      "color": "#2A7759"
+    },
+    {
+      "name": "Opt_U1_PMW3610",
+      "path": "Parts/05_Optics/Opt_U1_PMW3610.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "LM18_LSI",
+      "path": "Parts/05_Optics/LM18_LSI.step",
+      "color": "#55B5B2"
+    },
+    {
+      "name": "Opt_C1",
+      "path": "Parts/05_Optics/Opt_C1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C2",
+      "path": "Parts/05_Optics/Opt_C2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C3",
+      "path": "Parts/05_Optics/Opt_C3.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C4",
+      "path": "Parts/05_Optics/Opt_C4.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C5",
+      "path": "Parts/05_Optics/Opt_C5.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C6",
+      "path": "Parts/05_Optics/Opt_C6.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C7",
+      "path": "Parts/05_Optics/Opt_C7.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C8",
+      "path": "Parts/05_Optics/Opt_C8.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C9",
+      "path": "Parts/05_Optics/Opt_C9.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_R1",
+      "path": "Parts/05_Optics/Opt_R1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_U2",
+      "path": "Parts/05_Optics/Opt_U2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Bond_0",
+      "path": "Parts/06_Controller/Bond_0.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_1",
+      "path": "Parts/06_Controller/Bond_1.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_2",
+      "path": "Parts/06_Controller/Bond_2.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_3",
+      "path": "Parts/06_Controller/Bond_3.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Antenna_fit_zone",
+      "path": "Parts/07_RF_gauges/Antenna_fit_zone.step",
+      "color": "#1B363D"
+    },
+    {
+      "name": "Feed_zone",
+      "path": "Parts/07_RF_gauges/Feed_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "IPEX_mate_zone",
+      "path": "Parts/07_RF_gauges/IPEX_mate_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "XIAO_S3_0",
+      "path": "Parts/06_Controller/XIAO_S3_0.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_1",
+      "path": "Parts/06_Controller/XIAO_S3_1.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_2",
+      "path": "Parts/06_Controller/XIAO_S3_2.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_3",
+      "path": "Parts/06_Controller/XIAO_S3_3.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_4",
+      "path": "Parts/06_Controller/XIAO_S3_4.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_5",
+      "path": "Parts/06_Controller/XIAO_S3_5.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_6",
+      "path": "Parts/06_Controller/XIAO_S3_6.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_7",
+      "path": "Parts/06_Controller/XIAO_S3_7.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_8",
+      "path": "Parts/06_Controller/XIAO_S3_8.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_9",
+      "path": "Parts/06_Controller/XIAO_S3_9.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_10",
+      "path": "Parts/06_Controller/XIAO_S3_10.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_11",
+      "path": "Parts/06_Controller/XIAO_S3_11.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_12",
+      "path": "Parts/06_Controller/XIAO_S3_12.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_13",
+      "path": "Parts/06_Controller/XIAO_S3_13.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_14",
+      "path": "Parts/06_Controller/XIAO_S3_14.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_15",
+      "path": "Parts/06_Controller/XIAO_S3_15.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_16",
+      "path": "Parts/06_Controller/XIAO_S3_16.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_17",
+      "path": "Parts/06_Controller/XIAO_S3_17.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_18",
+      "path": "Parts/06_Controller/XIAO_S3_18.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_19",
+      "path": "Parts/06_Controller/XIAO_S3_19.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_20",
+      "path": "Parts/06_Controller/XIAO_S3_20.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_21",
+      "path": "Parts/06_Controller/XIAO_S3_21.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_22",
+      "path": "Parts/06_Controller/XIAO_S3_22.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_23",
+      "path": "Parts/06_Controller/XIAO_S3_23.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_24",
+      "path": "Parts/06_Controller/XIAO_S3_24.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_25",
+      "path": "Parts/06_Controller/XIAO_S3_25.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_26",
+      "path": "Parts/06_Controller/XIAO_S3_26.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_27",
+      "path": "Parts/06_Controller/XIAO_S3_27.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_28",
+      "path": "Parts/06_Controller/XIAO_S3_28.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_29",
+      "path": "Parts/06_Controller/XIAO_S3_29.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_30",
+      "path": "Parts/06_Controller/XIAO_S3_30.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_31",
+      "path": "Parts/06_Controller/XIAO_S3_31.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_32",
+      "path": "Parts/06_Controller/XIAO_S3_32.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_33",
+      "path": "Parts/06_Controller/XIAO_S3_33.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_34",
+      "path": "Parts/06_Controller/XIAO_S3_34.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_35",
+      "path": "Parts/06_Controller/XIAO_S3_35.step",
+      "color": "#D49C45"
+    },
+    {
+      "name": "XIAO_S3_36",
+      "path": "Parts/06_Controller/XIAO_S3_36.step",
+      "color": "#153F47"
+    },
+    {
+      "name": "SW1_body",
+      "path": "Parts/08_Switches/SW1_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW1_plunger",
+      "path": "Parts/08_Switches/SW1_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW1_lead1",
+      "path": "Parts/08_Switches/SW1_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead2",
+      "path": "Parts/08_Switches/SW1_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead3",
+      "path": "Parts/08_Switches/SW1_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_body",
+      "path": "Parts/08_Switches/SW2_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW2_plunger",
+      "path": "Parts/08_Switches/SW2_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW2_lead1",
+      "path": "Parts/08_Switches/SW2_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead2",
+      "path": "Parts/08_Switches/SW2_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead3",
+      "path": "Parts/08_Switches/SW2_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_body",
+      "path": "Parts/08_Switches/SW3_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW3_plunger",
+      "path": "Parts/08_Switches/SW3_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW3_lead1",
+      "path": "Parts/08_Switches/SW3_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead2",
+      "path": "Parts/08_Switches/SW3_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead3",
+      "path": "Parts/08_Switches/SW3_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_body",
+      "path": "Parts/08_Switches/SW4_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW4_plunger",
+      "path": "Parts/08_Switches/SW4_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW4_lead1",
+      "path": "Parts/08_Switches/SW4_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead2",
+      "path": "Parts/08_Switches/SW4_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead3",
+      "path": "Parts/08_Switches/SW4_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_body",
+      "path": "Parts/08_Switches/SW5_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW5_plunger",
+      "path": "Parts/08_Switches/SW5_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW5_lead1",
+      "path": "Parts/08_Switches/SW5_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead2",
+      "path": "Parts/08_Switches/SW5_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead3",
+      "path": "Parts/08_Switches/SW5_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_body",
+      "path": "Parts/08_Switches/SW6_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW6_plunger",
+      "path": "Parts/08_Switches/SW6_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW6_lead1",
+      "path": "Parts/08_Switches/SW6_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead2",
+      "path": "Parts/08_Switches/SW6_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead3",
+      "path": "Parts/08_Switches/SW6_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "Tray_Pair",
+      "path": "Parts/09_Printed_carriers/Tray_Pair.step",
+      "color": "#17B7A5"
+    },
+    {
+      "name": "Printed_fastener_Pair0",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Pair0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Pair1",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Pair1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Tray_Quad",
+      "path": "Parts/09_Printed_carriers/Tray_Quad.step",
+      "color": "#17B7A5"
+    },
+    {
+      "name": "Printed_fastener_Quad0",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Quad1",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Quad2",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad2.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Keeper",
+      "path": "Parts/04_Encoder/Keeper.step",
+      "color": "#FD8546"
+    },
+    {
+      "name": "Pilot_screw_L",
+      "path": "Parts/04_Encoder/Pilot_screw_L.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Pilot_screw_R",
+      "path": "Parts/04_Encoder/Pilot_screw_R.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Shim_L",
+      "path": "Parts/04_Encoder/Shim_L.step",
+      "color": "#B0F470"
+    },
+    {
+      "name": "Shim_R",
+      "path": "Parts/04_Encoder/Shim_R.step",
+      "color": "#B0F470"
+    }
+  ],
+  "Printed_Battery": [
+    {
+      "name": "Upper",
+      "path": "Parts/01_Shell/Upper.step",
+      "color": "#E6E8E0"
+    },
+    {
+      "name": "Lower",
+      "path": "Parts/01_Shell/Lower.step",
+      "color": "#3B5263"
+    },
+    {
+      "name": "Foot17",
+      "path": "Parts/01_Shell/Foot17.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Foot18",
+      "path": "Parts/01_Shell/Foot18.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Cap6",
+      "path": "Parts/02_Buttons/Cap6.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap5",
+      "path": "Parts/02_Buttons/Cap5.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap4",
+      "path": "Parts/02_Buttons/Cap4.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap3",
+      "path": "Parts/02_Buttons/Cap3.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap107",
+      "path": "Parts/02_Buttons/Cap107.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Link8",
+      "path": "Parts/02_Buttons/Link8.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link9",
+      "path": "Parts/02_Buttons/Link9.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link10",
+      "path": "Parts/02_Buttons/Link10.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link11",
+      "path": "Parts/02_Buttons/Link11.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link12",
+      "path": "Parts/02_Buttons/Link12.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link13",
+      "path": "Parts/02_Buttons/Link13.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link14",
+      "path": "Parts/02_Buttons/Link14.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link15",
+      "path": "Parts/02_Buttons/Link15.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Slider",
+      "path": "Parts/01_Shell/Slider.step",
+      "color": "#EF683A"
+    },
+    {
+      "name": "Aux_blank",
+      "path": "Parts/01_Shell/Aux_blank.step",
+      "color": "#304A5D"
+    },
+    {
+      "name": "Light_pipe",
+      "path": "Parts/01_Shell/Light_pipe.step",
+      "color": "#89BDC7"
+    },
+    {
+      "name": "Bearing28",
+      "path": "Parts/03_Trackball/Bearing28.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing29",
+      "path": "Parts/03_Trackball/Bearing29.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing30",
+      "path": "Parts/03_Trackball/Bearing30.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Cup",
+      "path": "Parts/03_Trackball/Cup.step",
+      "color": "#4B6880"
+    },
+    {
+      "name": "Ball",
+      "path": "Parts/03_Trackball/Ball.step",
+      "color": "#3076A6"
+    },
+    {
+      "name": "Collar",
+      "path": "Parts/03_Trackball/Collar.step",
+      "color": "#304B5A"
+    },
+    {
+      "name": "Ring",
+      "path": "Parts/03_Trackball/Ring.step",
+      "color": "#DB8437"
+    },
+    {
+      "name": "Pinion",
+      "path": "Parts/04_Encoder/Pinion.step",
+      "color": "#F4BF53"
+    },
+    {
+      "name": "Encoder",
+      "path": "Parts/04_Encoder/Encoder.step",
+      "color": "#824442"
+    },
+    {
+      "name": "Cup_screw59",
+      "path": "Parts/03_Trackball/Cup_screw59.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw60",
+      "path": "Parts/03_Trackball/Cup_screw60.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw62",
+      "path": "Parts/03_Trackball/Cup_screw62.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Sensor_fixing1",
+      "path": "Parts/05_Optics/Sensor_fixing1.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sensor_fixing4",
+      "path": "Parts/05_Optics/Sensor_fixing4.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sidera_2p1",
+      "path": "Parts/05_Optics/Sidera_2p1.step",
+      "color": "#2A7759"
+    },
+    {
+      "name": "Opt_U1_PMW3610",
+      "path": "Parts/05_Optics/Opt_U1_PMW3610.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "LM18_LSI",
+      "path": "Parts/05_Optics/LM18_LSI.step",
+      "color": "#55B5B2"
+    },
+    {
+      "name": "Opt_C1",
+      "path": "Parts/05_Optics/Opt_C1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C2",
+      "path": "Parts/05_Optics/Opt_C2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C3",
+      "path": "Parts/05_Optics/Opt_C3.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C4",
+      "path": "Parts/05_Optics/Opt_C4.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C5",
+      "path": "Parts/05_Optics/Opt_C5.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C6",
+      "path": "Parts/05_Optics/Opt_C6.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C7",
+      "path": "Parts/05_Optics/Opt_C7.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C8",
+      "path": "Parts/05_Optics/Opt_C8.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C9",
+      "path": "Parts/05_Optics/Opt_C9.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_R1",
+      "path": "Parts/05_Optics/Opt_R1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_U2",
+      "path": "Parts/05_Optics/Opt_U2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Battery_max_10x20x4p5",
+      "path": "Parts/11_Battery_option/Battery_max_10x20x4p5.step",
+      "color": "#ECC04E"
+    },
+    {
+      "name": "Battery_pad",
+      "path": "Parts/11_Battery_option/Battery_pad.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "SW7",
+      "path": "Parts/11_Battery_option/SW7.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "Bond_0",
+      "path": "Parts/06_Controller/Bond_0.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_1",
+      "path": "Parts/06_Controller/Bond_1.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_2",
+      "path": "Parts/06_Controller/Bond_2.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_3",
+      "path": "Parts/06_Controller/Bond_3.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Antenna_fit_zone",
+      "path": "Parts/07_RF_gauges/Antenna_fit_zone.step",
+      "color": "#1B363D"
+    },
+    {
+      "name": "Feed_zone",
+      "path": "Parts/07_RF_gauges/Feed_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "IPEX_mate_zone",
+      "path": "Parts/07_RF_gauges/IPEX_mate_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "XIAO_S3_0",
+      "path": "Parts/06_Controller/XIAO_S3_0.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_1",
+      "path": "Parts/06_Controller/XIAO_S3_1.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_2",
+      "path": "Parts/06_Controller/XIAO_S3_2.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_3",
+      "path": "Parts/06_Controller/XIAO_S3_3.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_4",
+      "path": "Parts/06_Controller/XIAO_S3_4.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_5",
+      "path": "Parts/06_Controller/XIAO_S3_5.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_6",
+      "path": "Parts/06_Controller/XIAO_S3_6.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_7",
+      "path": "Parts/06_Controller/XIAO_S3_7.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_8",
+      "path": "Parts/06_Controller/XIAO_S3_8.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_9",
+      "path": "Parts/06_Controller/XIAO_S3_9.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_10",
+      "path": "Parts/06_Controller/XIAO_S3_10.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_11",
+      "path": "Parts/06_Controller/XIAO_S3_11.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_12",
+      "path": "Parts/06_Controller/XIAO_S3_12.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_13",
+      "path": "Parts/06_Controller/XIAO_S3_13.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_14",
+      "path": "Parts/06_Controller/XIAO_S3_14.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_15",
+      "path": "Parts/06_Controller/XIAO_S3_15.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_16",
+      "path": "Parts/06_Controller/XIAO_S3_16.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_17",
+      "path": "Parts/06_Controller/XIAO_S3_17.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_18",
+      "path": "Parts/06_Controller/XIAO_S3_18.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_19",
+      "path": "Parts/06_Controller/XIAO_S3_19.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_20",
+      "path": "Parts/06_Controller/XIAO_S3_20.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_21",
+      "path": "Parts/06_Controller/XIAO_S3_21.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_22",
+      "path": "Parts/06_Controller/XIAO_S3_22.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_23",
+      "path": "Parts/06_Controller/XIAO_S3_23.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_24",
+      "path": "Parts/06_Controller/XIAO_S3_24.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_25",
+      "path": "Parts/06_Controller/XIAO_S3_25.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_26",
+      "path": "Parts/06_Controller/XIAO_S3_26.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_27",
+      "path": "Parts/06_Controller/XIAO_S3_27.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_28",
+      "path": "Parts/06_Controller/XIAO_S3_28.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_29",
+      "path": "Parts/06_Controller/XIAO_S3_29.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_30",
+      "path": "Parts/06_Controller/XIAO_S3_30.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_31",
+      "path": "Parts/06_Controller/XIAO_S3_31.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_32",
+      "path": "Parts/06_Controller/XIAO_S3_32.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_33",
+      "path": "Parts/06_Controller/XIAO_S3_33.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_34",
+      "path": "Parts/06_Controller/XIAO_S3_34.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_35",
+      "path": "Parts/06_Controller/XIAO_S3_35.step",
+      "color": "#D49C45"
+    },
+    {
+      "name": "XIAO_S3_36",
+      "path": "Parts/06_Controller/XIAO_S3_36.step",
+      "color": "#153F47"
+    },
+    {
+      "name": "SW1_body",
+      "path": "Parts/08_Switches/SW1_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW1_plunger",
+      "path": "Parts/08_Switches/SW1_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW1_lead1",
+      "path": "Parts/08_Switches/SW1_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead2",
+      "path": "Parts/08_Switches/SW1_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead3",
+      "path": "Parts/08_Switches/SW1_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_body",
+      "path": "Parts/08_Switches/SW2_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW2_plunger",
+      "path": "Parts/08_Switches/SW2_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW2_lead1",
+      "path": "Parts/08_Switches/SW2_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead2",
+      "path": "Parts/08_Switches/SW2_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead3",
+      "path": "Parts/08_Switches/SW2_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_body",
+      "path": "Parts/08_Switches/SW3_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW3_plunger",
+      "path": "Parts/08_Switches/SW3_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW3_lead1",
+      "path": "Parts/08_Switches/SW3_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead2",
+      "path": "Parts/08_Switches/SW3_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead3",
+      "path": "Parts/08_Switches/SW3_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_body",
+      "path": "Parts/08_Switches/SW4_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW4_plunger",
+      "path": "Parts/08_Switches/SW4_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW4_lead1",
+      "path": "Parts/08_Switches/SW4_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead2",
+      "path": "Parts/08_Switches/SW4_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead3",
+      "path": "Parts/08_Switches/SW4_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_body",
+      "path": "Parts/08_Switches/SW5_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW5_plunger",
+      "path": "Parts/08_Switches/SW5_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW5_lead1",
+      "path": "Parts/08_Switches/SW5_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead2",
+      "path": "Parts/08_Switches/SW5_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead3",
+      "path": "Parts/08_Switches/SW5_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_body",
+      "path": "Parts/08_Switches/SW6_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW6_plunger",
+      "path": "Parts/08_Switches/SW6_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW6_lead1",
+      "path": "Parts/08_Switches/SW6_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead2",
+      "path": "Parts/08_Switches/SW6_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead3",
+      "path": "Parts/08_Switches/SW6_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "Tray_Pair",
+      "path": "Parts/09_Printed_carriers/Tray_Pair.step",
+      "color": "#17B7A5"
+    },
+    {
+      "name": "Printed_fastener_Pair0",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Pair0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Pair1",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Pair1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Tray_Quad",
+      "path": "Parts/09_Printed_carriers/Tray_Quad.step",
+      "color": "#17B7A5"
+    },
+    {
+      "name": "Printed_fastener_Quad0",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Quad1",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Printed_fastener_Quad2",
+      "path": "Parts/09_Printed_carriers/Printed_fastener_Quad2.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Keeper",
+      "path": "Parts/04_Encoder/Keeper.step",
+      "color": "#FD8546"
+    },
+    {
+      "name": "Pilot_screw_L",
+      "path": "Parts/04_Encoder/Pilot_screw_L.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Pilot_screw_R",
+      "path": "Parts/04_Encoder/Pilot_screw_R.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Shim_L",
+      "path": "Parts/04_Encoder/Shim_L.step",
+      "color": "#B0F470"
+    },
+    {
+      "name": "Shim_R",
+      "path": "Parts/04_Encoder/Shim_R.step",
+      "color": "#B0F470"
+    }
+  ],
+  "PCB_USB": [
+    {
+      "name": "Upper",
+      "path": "Parts/01_Shell/Upper.step",
+      "color": "#E6E8E0"
+    },
+    {
+      "name": "Lower",
+      "path": "Parts/01_Shell/Lower.step",
+      "color": "#3B5263"
+    },
+    {
+      "name": "Foot17",
+      "path": "Parts/01_Shell/Foot17.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Foot18",
+      "path": "Parts/01_Shell/Foot18.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Cap6",
+      "path": "Parts/02_Buttons/Cap6.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap5",
+      "path": "Parts/02_Buttons/Cap5.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap4",
+      "path": "Parts/02_Buttons/Cap4.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap3",
+      "path": "Parts/02_Buttons/Cap3.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap107",
+      "path": "Parts/02_Buttons/Cap107.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Link8",
+      "path": "Parts/02_Buttons/Link8.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link9",
+      "path": "Parts/02_Buttons/Link9.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link10",
+      "path": "Parts/02_Buttons/Link10.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link11",
+      "path": "Parts/02_Buttons/Link11.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link12",
+      "path": "Parts/02_Buttons/Link12.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link13",
+      "path": "Parts/02_Buttons/Link13.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link14",
+      "path": "Parts/02_Buttons/Link14.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link15",
+      "path": "Parts/02_Buttons/Link15.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Slider",
+      "path": "Parts/01_Shell/Slider.step",
+      "color": "#EF683A"
+    },
+    {
+      "name": "Aux_blank",
+      "path": "Parts/01_Shell/Aux_blank.step",
+      "color": "#304A5D"
+    },
+    {
+      "name": "Light_pipe",
+      "path": "Parts/01_Shell/Light_pipe.step",
+      "color": "#89BDC7"
+    },
+    {
+      "name": "Bearing28",
+      "path": "Parts/03_Trackball/Bearing28.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing29",
+      "path": "Parts/03_Trackball/Bearing29.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing30",
+      "path": "Parts/03_Trackball/Bearing30.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Cup",
+      "path": "Parts/03_Trackball/Cup.step",
+      "color": "#4B6880"
+    },
+    {
+      "name": "Ball",
+      "path": "Parts/03_Trackball/Ball.step",
+      "color": "#3076A6"
+    },
+    {
+      "name": "Collar",
+      "path": "Parts/03_Trackball/Collar.step",
+      "color": "#304B5A"
+    },
+    {
+      "name": "Ring",
+      "path": "Parts/03_Trackball/Ring.step",
+      "color": "#DB8437"
+    },
+    {
+      "name": "Pinion",
+      "path": "Parts/04_Encoder/Pinion.step",
+      "color": "#F4BF53"
+    },
+    {
+      "name": "Encoder",
+      "path": "Parts/04_Encoder/Encoder.step",
+      "color": "#824442"
+    },
+    {
+      "name": "Cup_screw59",
+      "path": "Parts/03_Trackball/Cup_screw59.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw60",
+      "path": "Parts/03_Trackball/Cup_screw60.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw62",
+      "path": "Parts/03_Trackball/Cup_screw62.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Sensor_fixing1",
+      "path": "Parts/05_Optics/Sensor_fixing1.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sensor_fixing4",
+      "path": "Parts/05_Optics/Sensor_fixing4.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sidera_2p1",
+      "path": "Parts/05_Optics/Sidera_2p1.step",
+      "color": "#2A7759"
+    },
+    {
+      "name": "Opt_U1_PMW3610",
+      "path": "Parts/05_Optics/Opt_U1_PMW3610.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "LM18_LSI",
+      "path": "Parts/05_Optics/LM18_LSI.step",
+      "color": "#55B5B2"
+    },
+    {
+      "name": "Opt_C1",
+      "path": "Parts/05_Optics/Opt_C1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C2",
+      "path": "Parts/05_Optics/Opt_C2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C3",
+      "path": "Parts/05_Optics/Opt_C3.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C4",
+      "path": "Parts/05_Optics/Opt_C4.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C5",
+      "path": "Parts/05_Optics/Opt_C5.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C6",
+      "path": "Parts/05_Optics/Opt_C6.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C7",
+      "path": "Parts/05_Optics/Opt_C7.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C8",
+      "path": "Parts/05_Optics/Opt_C8.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C9",
+      "path": "Parts/05_Optics/Opt_C9.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_R1",
+      "path": "Parts/05_Optics/Opt_R1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_U2",
+      "path": "Parts/05_Optics/Opt_U2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Bond_0",
+      "path": "Parts/06_Controller/Bond_0.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_1",
+      "path": "Parts/06_Controller/Bond_1.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_2",
+      "path": "Parts/06_Controller/Bond_2.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_3",
+      "path": "Parts/06_Controller/Bond_3.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Antenna_fit_zone",
+      "path": "Parts/07_RF_gauges/Antenna_fit_zone.step",
+      "color": "#1B363D"
+    },
+    {
+      "name": "Feed_zone",
+      "path": "Parts/07_RF_gauges/Feed_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "IPEX_mate_zone",
+      "path": "Parts/07_RF_gauges/IPEX_mate_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "XIAO_S3_0",
+      "path": "Parts/06_Controller/XIAO_S3_0.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_1",
+      "path": "Parts/06_Controller/XIAO_S3_1.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_2",
+      "path": "Parts/06_Controller/XIAO_S3_2.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_3",
+      "path": "Parts/06_Controller/XIAO_S3_3.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_4",
+      "path": "Parts/06_Controller/XIAO_S3_4.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_5",
+      "path": "Parts/06_Controller/XIAO_S3_5.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_6",
+      "path": "Parts/06_Controller/XIAO_S3_6.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_7",
+      "path": "Parts/06_Controller/XIAO_S3_7.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_8",
+      "path": "Parts/06_Controller/XIAO_S3_8.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_9",
+      "path": "Parts/06_Controller/XIAO_S3_9.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_10",
+      "path": "Parts/06_Controller/XIAO_S3_10.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_11",
+      "path": "Parts/06_Controller/XIAO_S3_11.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_12",
+      "path": "Parts/06_Controller/XIAO_S3_12.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_13",
+      "path": "Parts/06_Controller/XIAO_S3_13.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_14",
+      "path": "Parts/06_Controller/XIAO_S3_14.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_15",
+      "path": "Parts/06_Controller/XIAO_S3_15.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_16",
+      "path": "Parts/06_Controller/XIAO_S3_16.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_17",
+      "path": "Parts/06_Controller/XIAO_S3_17.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_18",
+      "path": "Parts/06_Controller/XIAO_S3_18.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_19",
+      "path": "Parts/06_Controller/XIAO_S3_19.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_20",
+      "path": "Parts/06_Controller/XIAO_S3_20.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_21",
+      "path": "Parts/06_Controller/XIAO_S3_21.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_22",
+      "path": "Parts/06_Controller/XIAO_S3_22.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_23",
+      "path": "Parts/06_Controller/XIAO_S3_23.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_24",
+      "path": "Parts/06_Controller/XIAO_S3_24.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_25",
+      "path": "Parts/06_Controller/XIAO_S3_25.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_26",
+      "path": "Parts/06_Controller/XIAO_S3_26.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_27",
+      "path": "Parts/06_Controller/XIAO_S3_27.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_28",
+      "path": "Parts/06_Controller/XIAO_S3_28.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_29",
+      "path": "Parts/06_Controller/XIAO_S3_29.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_30",
+      "path": "Parts/06_Controller/XIAO_S3_30.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_31",
+      "path": "Parts/06_Controller/XIAO_S3_31.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_32",
+      "path": "Parts/06_Controller/XIAO_S3_32.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_33",
+      "path": "Parts/06_Controller/XIAO_S3_33.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_34",
+      "path": "Parts/06_Controller/XIAO_S3_34.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_35",
+      "path": "Parts/06_Controller/XIAO_S3_35.step",
+      "color": "#D49C45"
+    },
+    {
+      "name": "XIAO_S3_36",
+      "path": "Parts/06_Controller/XIAO_S3_36.step",
+      "color": "#153F47"
+    },
+    {
+      "name": "SW1_body",
+      "path": "Parts/08_Switches/SW1_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW1_plunger",
+      "path": "Parts/08_Switches/SW1_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW1_lead1",
+      "path": "Parts/08_Switches/SW1_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead2",
+      "path": "Parts/08_Switches/SW1_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead3",
+      "path": "Parts/08_Switches/SW1_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_body",
+      "path": "Parts/08_Switches/SW2_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW2_plunger",
+      "path": "Parts/08_Switches/SW2_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW2_lead1",
+      "path": "Parts/08_Switches/SW2_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead2",
+      "path": "Parts/08_Switches/SW2_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead3",
+      "path": "Parts/08_Switches/SW2_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_body",
+      "path": "Parts/08_Switches/SW3_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW3_plunger",
+      "path": "Parts/08_Switches/SW3_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW3_lead1",
+      "path": "Parts/08_Switches/SW3_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead2",
+      "path": "Parts/08_Switches/SW3_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead3",
+      "path": "Parts/08_Switches/SW3_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_body",
+      "path": "Parts/08_Switches/SW4_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW4_plunger",
+      "path": "Parts/08_Switches/SW4_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW4_lead1",
+      "path": "Parts/08_Switches/SW4_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead2",
+      "path": "Parts/08_Switches/SW4_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead3",
+      "path": "Parts/08_Switches/SW4_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_body",
+      "path": "Parts/08_Switches/SW5_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW5_plunger",
+      "path": "Parts/08_Switches/SW5_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW5_lead1",
+      "path": "Parts/08_Switches/SW5_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead2",
+      "path": "Parts/08_Switches/SW5_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead3",
+      "path": "Parts/08_Switches/SW5_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_body",
+      "path": "Parts/08_Switches/SW6_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW6_plunger",
+      "path": "Parts/08_Switches/SW6_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW6_lead1",
+      "path": "Parts/08_Switches/SW6_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead2",
+      "path": "Parts/08_Switches/SW6_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead3",
+      "path": "Parts/08_Switches/SW6_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "PCB_Pair",
+      "path": "Parts/10_PCB_carriers/PCB_Pair.step",
+      "color": "#336FBD"
+    },
+    {
+      "name": "PCB_fastener_Pair0",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Pair0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Pair1",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Pair1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_Quad",
+      "path": "Parts/10_PCB_carriers/PCB_Quad.step",
+      "color": "#336FBD"
+    },
+    {
+      "name": "PCB_fastener_Quad0",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Quad1",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Quad2",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad2.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Keeper",
+      "path": "Parts/04_Encoder/Keeper.step",
+      "color": "#FD8546"
+    },
+    {
+      "name": "Pilot_screw_L",
+      "path": "Parts/04_Encoder/Pilot_screw_L.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Pilot_screw_R",
+      "path": "Parts/04_Encoder/Pilot_screw_R.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Shim_L",
+      "path": "Parts/04_Encoder/Shim_L.step",
+      "color": "#B0F470"
+    },
+    {
+      "name": "Shim_R",
+      "path": "Parts/04_Encoder/Shim_R.step",
+      "color": "#B0F470"
+    }
+  ],
+  "PCB_Battery": [
+    {
+      "name": "Upper",
+      "path": "Parts/01_Shell/Upper.step",
+      "color": "#E6E8E0"
+    },
+    {
+      "name": "Lower",
+      "path": "Parts/01_Shell/Lower.step",
+      "color": "#3B5263"
+    },
+    {
+      "name": "Foot17",
+      "path": "Parts/01_Shell/Foot17.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Foot18",
+      "path": "Parts/01_Shell/Foot18.step",
+      "color": "#202C39"
+    },
+    {
+      "name": "Cap6",
+      "path": "Parts/02_Buttons/Cap6.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap5",
+      "path": "Parts/02_Buttons/Cap5.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap4",
+      "path": "Parts/02_Buttons/Cap4.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap3",
+      "path": "Parts/02_Buttons/Cap3.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Cap107",
+      "path": "Parts/02_Buttons/Cap107.step",
+      "color": "#F7EFD9"
+    },
+    {
+      "name": "Link8",
+      "path": "Parts/02_Buttons/Link8.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link9",
+      "path": "Parts/02_Buttons/Link9.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link10",
+      "path": "Parts/02_Buttons/Link10.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link11",
+      "path": "Parts/02_Buttons/Link11.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link12",
+      "path": "Parts/02_Buttons/Link12.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link13",
+      "path": "Parts/02_Buttons/Link13.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link14",
+      "path": "Parts/02_Buttons/Link14.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Link15",
+      "path": "Parts/02_Buttons/Link15.step",
+      "color": "#B7BEC7"
+    },
+    {
+      "name": "Slider",
+      "path": "Parts/01_Shell/Slider.step",
+      "color": "#EF683A"
+    },
+    {
+      "name": "Aux_blank",
+      "path": "Parts/01_Shell/Aux_blank.step",
+      "color": "#304A5D"
+    },
+    {
+      "name": "Light_pipe",
+      "path": "Parts/01_Shell/Light_pipe.step",
+      "color": "#89BDC7"
+    },
+    {
+      "name": "Bearing28",
+      "path": "Parts/03_Trackball/Bearing28.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing29",
+      "path": "Parts/03_Trackball/Bearing29.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Bearing30",
+      "path": "Parts/03_Trackball/Bearing30.step",
+      "color": "#CFDBE2"
+    },
+    {
+      "name": "Cup",
+      "path": "Parts/03_Trackball/Cup.step",
+      "color": "#4B6880"
+    },
+    {
+      "name": "Ball",
+      "path": "Parts/03_Trackball/Ball.step",
+      "color": "#3076A6"
+    },
+    {
+      "name": "Collar",
+      "path": "Parts/03_Trackball/Collar.step",
+      "color": "#304B5A"
+    },
+    {
+      "name": "Ring",
+      "path": "Parts/03_Trackball/Ring.step",
+      "color": "#DB8437"
+    },
+    {
+      "name": "Pinion",
+      "path": "Parts/04_Encoder/Pinion.step",
+      "color": "#F4BF53"
+    },
+    {
+      "name": "Encoder",
+      "path": "Parts/04_Encoder/Encoder.step",
+      "color": "#824442"
+    },
+    {
+      "name": "Cup_screw59",
+      "path": "Parts/03_Trackball/Cup_screw59.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw60",
+      "path": "Parts/03_Trackball/Cup_screw60.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Cup_screw62",
+      "path": "Parts/03_Trackball/Cup_screw62.step",
+      "color": "#A3B4C1"
+    },
+    {
+      "name": "Sensor_fixing1",
+      "path": "Parts/05_Optics/Sensor_fixing1.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sensor_fixing4",
+      "path": "Parts/05_Optics/Sensor_fixing4.step",
+      "color": "#A6B2B7"
+    },
+    {
+      "name": "Sidera_2p1",
+      "path": "Parts/05_Optics/Sidera_2p1.step",
+      "color": "#2A7759"
+    },
+    {
+      "name": "Opt_U1_PMW3610",
+      "path": "Parts/05_Optics/Opt_U1_PMW3610.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "LM18_LSI",
+      "path": "Parts/05_Optics/LM18_LSI.step",
+      "color": "#55B5B2"
+    },
+    {
+      "name": "Opt_C1",
+      "path": "Parts/05_Optics/Opt_C1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C2",
+      "path": "Parts/05_Optics/Opt_C2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C3",
+      "path": "Parts/05_Optics/Opt_C3.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C4",
+      "path": "Parts/05_Optics/Opt_C4.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C5",
+      "path": "Parts/05_Optics/Opt_C5.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C6",
+      "path": "Parts/05_Optics/Opt_C6.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C7",
+      "path": "Parts/05_Optics/Opt_C7.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C8",
+      "path": "Parts/05_Optics/Opt_C8.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_C9",
+      "path": "Parts/05_Optics/Opt_C9.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_R1",
+      "path": "Parts/05_Optics/Opt_R1.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Opt_U2",
+      "path": "Parts/05_Optics/Opt_U2.step",
+      "color": "#CAAF76"
+    },
+    {
+      "name": "Battery_max_10x20x4p5",
+      "path": "Parts/11_Battery_option/Battery_max_10x20x4p5.step",
+      "color": "#ECC04E"
+    },
+    {
+      "name": "Battery_pad",
+      "path": "Parts/11_Battery_option/Battery_pad.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "SW7",
+      "path": "Parts/11_Battery_option/SW7.step",
+      "color": "#252D37"
+    },
+    {
+      "name": "Bond_0",
+      "path": "Parts/06_Controller/Bond_0.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_1",
+      "path": "Parts/06_Controller/Bond_1.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_2",
+      "path": "Parts/06_Controller/Bond_2.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Bond_3",
+      "path": "Parts/06_Controller/Bond_3.step",
+      "color": "#C4C1A8"
+    },
+    {
+      "name": "Antenna_fit_zone",
+      "path": "Parts/07_RF_gauges/Antenna_fit_zone.step",
+      "color": "#1B363D"
+    },
+    {
+      "name": "Feed_zone",
+      "path": "Parts/07_RF_gauges/Feed_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "IPEX_mate_zone",
+      "path": "Parts/07_RF_gauges/IPEX_mate_zone.step",
+      "color": "#D19E41"
+    },
+    {
+      "name": "XIAO_S3_0",
+      "path": "Parts/06_Controller/XIAO_S3_0.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_1",
+      "path": "Parts/06_Controller/XIAO_S3_1.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_2",
+      "path": "Parts/06_Controller/XIAO_S3_2.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_3",
+      "path": "Parts/06_Controller/XIAO_S3_3.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_4",
+      "path": "Parts/06_Controller/XIAO_S3_4.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_5",
+      "path": "Parts/06_Controller/XIAO_S3_5.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_6",
+      "path": "Parts/06_Controller/XIAO_S3_6.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_7",
+      "path": "Parts/06_Controller/XIAO_S3_7.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_8",
+      "path": "Parts/06_Controller/XIAO_S3_8.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_9",
+      "path": "Parts/06_Controller/XIAO_S3_9.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_10",
+      "path": "Parts/06_Controller/XIAO_S3_10.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_11",
+      "path": "Parts/06_Controller/XIAO_S3_11.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_12",
+      "path": "Parts/06_Controller/XIAO_S3_12.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_13",
+      "path": "Parts/06_Controller/XIAO_S3_13.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_14",
+      "path": "Parts/06_Controller/XIAO_S3_14.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_15",
+      "path": "Parts/06_Controller/XIAO_S3_15.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_16",
+      "path": "Parts/06_Controller/XIAO_S3_16.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_17",
+      "path": "Parts/06_Controller/XIAO_S3_17.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_18",
+      "path": "Parts/06_Controller/XIAO_S3_18.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_19",
+      "path": "Parts/06_Controller/XIAO_S3_19.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_20",
+      "path": "Parts/06_Controller/XIAO_S3_20.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_21",
+      "path": "Parts/06_Controller/XIAO_S3_21.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_22",
+      "path": "Parts/06_Controller/XIAO_S3_22.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_23",
+      "path": "Parts/06_Controller/XIAO_S3_23.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_24",
+      "path": "Parts/06_Controller/XIAO_S3_24.step",
+      "color": "#BECED6"
+    },
+    {
+      "name": "XIAO_S3_25",
+      "path": "Parts/06_Controller/XIAO_S3_25.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_26",
+      "path": "Parts/06_Controller/XIAO_S3_26.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_27",
+      "path": "Parts/06_Controller/XIAO_S3_27.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_28",
+      "path": "Parts/06_Controller/XIAO_S3_28.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_29",
+      "path": "Parts/06_Controller/XIAO_S3_29.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_30",
+      "path": "Parts/06_Controller/XIAO_S3_30.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_31",
+      "path": "Parts/06_Controller/XIAO_S3_31.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_32",
+      "path": "Parts/06_Controller/XIAO_S3_32.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_33",
+      "path": "Parts/06_Controller/XIAO_S3_33.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_34",
+      "path": "Parts/06_Controller/XIAO_S3_34.step",
+      "color": "#314552"
+    },
+    {
+      "name": "XIAO_S3_35",
+      "path": "Parts/06_Controller/XIAO_S3_35.step",
+      "color": "#D49C45"
+    },
+    {
+      "name": "XIAO_S3_36",
+      "path": "Parts/06_Controller/XIAO_S3_36.step",
+      "color": "#153F47"
+    },
+    {
+      "name": "SW1_body",
+      "path": "Parts/08_Switches/SW1_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW1_plunger",
+      "path": "Parts/08_Switches/SW1_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW1_lead1",
+      "path": "Parts/08_Switches/SW1_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead2",
+      "path": "Parts/08_Switches/SW1_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW1_lead3",
+      "path": "Parts/08_Switches/SW1_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_body",
+      "path": "Parts/08_Switches/SW2_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW2_plunger",
+      "path": "Parts/08_Switches/SW2_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW2_lead1",
+      "path": "Parts/08_Switches/SW2_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead2",
+      "path": "Parts/08_Switches/SW2_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW2_lead3",
+      "path": "Parts/08_Switches/SW2_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_body",
+      "path": "Parts/08_Switches/SW3_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW3_plunger",
+      "path": "Parts/08_Switches/SW3_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW3_lead1",
+      "path": "Parts/08_Switches/SW3_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead2",
+      "path": "Parts/08_Switches/SW3_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW3_lead3",
+      "path": "Parts/08_Switches/SW3_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_body",
+      "path": "Parts/08_Switches/SW4_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW4_plunger",
+      "path": "Parts/08_Switches/SW4_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW4_lead1",
+      "path": "Parts/08_Switches/SW4_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead2",
+      "path": "Parts/08_Switches/SW4_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW4_lead3",
+      "path": "Parts/08_Switches/SW4_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_body",
+      "path": "Parts/08_Switches/SW5_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW5_plunger",
+      "path": "Parts/08_Switches/SW5_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW5_lead1",
+      "path": "Parts/08_Switches/SW5_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead2",
+      "path": "Parts/08_Switches/SW5_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW5_lead3",
+      "path": "Parts/08_Switches/SW5_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_body",
+      "path": "Parts/08_Switches/SW6_body.step",
+      "color": "#242F3A"
+    },
+    {
+      "name": "SW6_plunger",
+      "path": "Parts/08_Switches/SW6_plunger.step",
+      "color": "#FAFAEE"
+    },
+    {
+      "name": "SW6_lead1",
+      "path": "Parts/08_Switches/SW6_lead1.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead2",
+      "path": "Parts/08_Switches/SW6_lead2.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "SW6_lead3",
+      "path": "Parts/08_Switches/SW6_lead3.step",
+      "color": "#C5CFD2"
+    },
+    {
+      "name": "PCB_Pair",
+      "path": "Parts/10_PCB_carriers/PCB_Pair.step",
+      "color": "#336FBD"
+    },
+    {
+      "name": "PCB_fastener_Pair0",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Pair0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Pair1",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Pair1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_Quad",
+      "path": "Parts/10_PCB_carriers/PCB_Quad.step",
+      "color": "#336FBD"
+    },
+    {
+      "name": "PCB_fastener_Quad0",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad0.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Quad1",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad1.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "PCB_fastener_Quad2",
+      "path": "Parts/10_PCB_carriers/PCB_fastener_Quad2.step",
+      "color": "#A7B5C2"
+    },
+    {
+      "name": "Keeper",
+      "path": "Parts/04_Encoder/Keeper.step",
+      "color": "#FD8546"
+    },
+    {
+      "name": "Pilot_screw_L",
+      "path": "Parts/04_Encoder/Pilot_screw_L.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Pilot_screw_R",
+      "path": "Parts/04_Encoder/Pilot_screw_R.step",
+      "color": "#B3BDC5"
+    },
+    {
+      "name": "Shim_L",
+      "path": "Parts/04_Encoder/Shim_L.step",
+      "color": "#B0F470"
+    },
+    {
+      "name": "Shim_R",
+      "path": "Parts/04_Encoder/Shim_R.step",
+      "color": "#B0F470"
+    }
+  ]
+}

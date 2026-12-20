@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.FCStd[0-9]*
+*.FCBak
+*.kicad_prl
+*.kicad_pro-bak
+*-backups/
+*.lck
+~*
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+Rebuilt_*.step

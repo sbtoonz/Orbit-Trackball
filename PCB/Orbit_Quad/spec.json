@@ -1,0 +1,139 @@
+{
+  "root": "73f4f5e5-8788-4c73-a3d9-448098a03535",
+  "components": [
+    {
+      "ref": "SW3",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCR",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K3"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "8a0a147d-23e0-48dd-a0e6-0b1629dc5e03"
+    },
+    {
+      "ref": "SW4",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCL",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K4"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "61f7df80-c9b4-471f-b6a4-09a930437bdc"
+    },
+    {
+      "ref": "SW5",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCU",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K5"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "193b3549-81d4-4a54-9ec0-c7e6decef9a0"
+    },
+    {
+      "ref": "SW6",
+      "value": "D2FC-F-7N(20M)",
+      "footprint": "D2FCU",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "COM",
+          "GND"
+        ],
+        [
+          "2",
+          "NO",
+          "K6"
+        ],
+        [
+          "3",
+          "DUMMY",
+          ""
+        ]
+      ],
+      "id": "aee959fd-e3fc-4be0-bf84-e25aa8cef3e0"
+    },
+    {
+      "ref": "J1",
+      "value": "SOLDER",
+      "footprint": "Wire5",
+      "kind": "connector",
+      "pins": [
+        [
+          "1",
+          "K3",
+          "K3"
+        ],
+        [
+          "2",
+          "K5",
+          "K5"
+        ],
+        [
+          "3",
+          "GND",
+          "GND"
+        ],
+        [
+          "4",
+          "K6",
+          "K6"
+        ],
+        [
+          "5",
+          "K4",
+          "K4"
+        ]
+      ],
+      "id": "c8a58bb7-c0bd-4214-acc0-84fe95bc9058"
+    }
+  ],
+  "failed": [],
+  "pinmap": [
+    "Direct active low"
+  ]
+}

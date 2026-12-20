@@ -1,0 +1,10 @@
+native 144 visible 134
+labels missing set() bad []
+visible Counter({'06_Controller': 41, '08_Switches': 30, '05_Optics': 16, '02_Buttons': 13, '03_Trackball': 10, '01_Shell': 7, '04_Encoder': 7, '09_Printed_carriers': 7, '11_Battery_option': 3})
+Upper BoundBox (-18.2238, -68.024, -24.9422, 18.2238, 68.024, -9.94225)
+Lower BoundBox (-18.2207, -68.0209, -29.5, 18.2207, 68.0205, -19.53)
+Cap107 BoundBox (-15.5, -65.1938, -21.1498, 15.5002, -37.8343, -9.72945)
+Ring BoundBox (-17.5262, -17.5264, -18.0822, 17.5261, 17.526, -0.954497)
+Pinion BoundBox (-4.4261, -24.4192, -22.6, 4.4119, -15.5812, -15.2668)
+Sidera_2p1 BoundBox (-11.75, -15.75, -24.9123, 11.75, 15.75, -23.3122)
+XIAO_S3_36 BoundBox (-2.2124, 43.5267, -22.425, 15.5676, 64.4817, -21.175)
