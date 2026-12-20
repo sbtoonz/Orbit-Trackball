@@ -2,7 +2,7 @@
 
 A 25 mm trackball prototype with six switches, a geared scroll ring and a PMW3610 optical module. The web interface combines a 3D assembly, configuration-specific downloads and an editable USD bill of materials. It runs in a browser without a backend or build step.
 
-**New here?** Read [PUBLISH.md](PUBLISH.md) for GitHub Pages setup or open `index.html` in a browser after extracting everything. The working site needs its adjacent `assets` folder. For a single file you can open offline, download [the standalone configurator](downloads/Orbit_F_BOM_2U.html) or [the lightweight shopping list](downloads/Orbit_F_Shopping_2U.html).
+**New here?** The working site needs its adjacent `assets` folder. For a single file you can open offline, download [the standalone configurator](downloads/Orbit_F_BOM_2U.html) or [the lightweight shopping list](downloads/Orbit_F_Shopping_2U.html).
 
 ## Start a build
 
