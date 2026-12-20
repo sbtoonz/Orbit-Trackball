@@ -1,15 +1,24 @@
 # Orbit F | Trackball configurator and hardware
 
-A 25 mm trackball prototype with six switches, a geared scroll ring and a PMW3610 optical module. The web interface combines a 3D assembly, configuration-specific downloads and an editable USD bill of materials. It runs in a browser without a backend or build step.
+**[Configure your Orbit F and download your files](https://sbtoonz.github.io/Orbit-Trackball/)**
 
-**New here?** The working site needs its adjacent `assets` folder. For a single file you can open offline, download [the standalone configurator](downloads/Orbit_F_BOM_2U.html) or [the lightweight shopping list](downloads/Orbit_F_Shopping_2U.html).
+[Browse all files](https://sbtoonz.github.io/Orbit-Trackball/files.html) · [Read the build guide](https://sbtoonz.github.io/Orbit-Trackball/guide.html) · [View the bill of materials](https://sbtoonz.github.io/Orbit-Trackball/#cost)
 
-## Start a build
+Orbit F is a 25 mm trackball prototype with six switches, a geared scroll ring and a PMW3610 optical sensor. You can preview the assembly in 3D, choose parts and download the files for your build directly from your browser. No installation or repository clone is required.
 
-1. Read the [mechanical guide](START_HERE.md) and [fit notes](Docs/Fit_and_print.md). Print the [fit test](downloads/Orbit_F_Fit_Test.zip) first.
-2. Use the [FreeCAD master](Orbit_F_Master.FCStd) for grouped solids or pick a full STEP below. The default in the web configurator is the printed USB version. The FreeCAD master opens with the optional battery gauge visible.
-3. Choose [the print set](downloads/Orbit_F_Print_Set.zip) or [the KiCad carrier projects](downloads/Orbit_F_KiCad.zip) for your switch mounting arrangement. Both arrangements still require the shell, a separate optical module, a controller and hand wiring.
-4. Check the [integration notes](Docs/Integration.md), pin assignments and total purchase cost before ordering. A subtotal excludes unpriced rows. Export the CSV before leaving the page to keep edited prices.
+## Get the files for your build
+
+1. **[Open the configurator](https://sbtoonz.github.io/Orbit-Trackball/)** and choose your controller, switch mounts, power source and stabilizers. For a first build, start with the **XIAO ESP32-S3**, **Printed carriers** and **USB power**.
+2. **Download your CAD.** Choose **Selected assembly · STEP** for the XIAO configuration shown. The SuperMini is a fit trial, so its button downloads only the alternate lower shell.
+3. **Get the fabrication files.** Choose **Print set · STL** for printed switch mounts or **KiCad projects** for the two passive switch boards. If you choose PCBs, also get the [print set](https://sbtoonz.github.io/Orbit-Trackball/downloads/Orbit_F_Print_Set.zip) for the enclosure and moving parts. Both builds use a separate controller, optical module and hand wiring.
+4. **Export your shopping list.** Scroll to **Bill of materials**, enter any missing prices and select **Export selected BOM · CSV** before closing the tab. The subtotal excludes unpriced items.
+5. **Print the [fit test](https://sbtoonz.github.io/Orbit-Trackball/downloads/Orbit_F_Fit_Test.zip) first.** Check the [fit notes](Docs/Fit_and_print.md) and [wiring guide](Docs/Integration.md) before printing the full case or ordering electronics.
+
+> **Fit check:** The Cherry 2U option changes the price estimate only. The CAD still uses the original stabilizer shape. Verify the wire bends before ordering a full set.
+
+## Direct CAD downloads
+
+Open the [FreeCAD master](Orbit_F_Master.FCStd) to work with grouped solids, or choose one of the four XIAO assemblies below. The FreeCAD master opens with the battery gauge visible. The web configurator defaults to USB power.
 
 | XIAO ESP32-S3 assembly | USB | Optional battery envelope |
 |---|---|---|
@@ -18,7 +27,11 @@ A 25 mm trackball prototype with six switches, a geared scroll ring and a PMW361
 
 ## Scope
 
-The design is a fit prototype. The SuperMini HW-747 is represented by [fit-test geometry](SuperMini_fit_only/), with an estimated bare board and alternate lower. Its USB alignment, components and charging circuit need physical checks. The Cherry 2U option changes the parts estimate only. The assembly retains the original wire shape. No drop-in match has been established. Battery approval, thin walls, bearing pocket fit, final fasteners, wire routing and firmware remain open. This repository does not include a complete assembled-PCB order.
+The design is a fit prototype. The SuperMini HW-747 is represented by [fit-test geometry](SuperMini_fit_only/), with an estimated bare board and alternate lower. Its USB alignment, components and charging circuit need physical checks. Battery approval, thin walls, bearing pocket fit, final fasteners, wire routing and firmware remain open. This repository does not include a complete assembled-PCB order.
+
+## Offline use
+
+Download the [standalone configurator](https://sbtoonz.github.io/Orbit-Trackball/downloads/Orbit_F_BOM_2U.html) or the [lightweight shopping list](https://sbtoonz.github.io/Orbit-Trackball/downloads/Orbit_F_Shopping_2U.html) and open the saved HTML file in a browser. For the entire project, use **Code → Download ZIP** on GitHub. Keep `index.html` beside its `assets` folder.
 
 ## File map
 
@@ -27,7 +40,7 @@ The design is a fit prototype. The SuperMini HW-747 is represented by [fit-test 
 - [Print](Print/), [Tests_CAD](Tests_CAD/) and [PCB](PCB/) contain the print meshes, fit gauges and KiCad projects.
 - [Docs](Docs/) includes wiring, pin maps, placement, baseline pricing and third-party notices. The live calculator includes additional sourcing choices.
 - The original complete ZIP has been expanded into the repository. [Original viewer](Orbit_F_Viewer.html), [offline pages and print packs](downloads/) and [earlier versions](archive/) preserve the Revision F material without nesting the original 70 MB project archive.
-- The hosted entry point is `index.html`. The [file index](files.html) and [build guide](guide.html) use plain HTML. Open them on the site or locally in a browser.
+- The hosted entry point is `index.html`. The [file index](https://sbtoonz.github.io/Orbit-Trackball/files.html) and [build guide](https://sbtoonz.github.io/Orbit-Trackball/guide.html) also work locally after extraction.
 
 ## Publishing and reuse
 
